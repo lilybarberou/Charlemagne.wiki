@@ -1,5 +1,3 @@
-# Présentation
-
 [Partie administrateur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
 - [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#accueil)
 - [Commandes](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#commandes)
