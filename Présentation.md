@@ -1,0 +1,13 @@
+[Partie administrateur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
+- [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#accueil)
+- [Commandes](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#commandes)
+- [Comptes](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#comptes)
+- [Dates](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#dates)
+- [Plats](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#plats)
+
+[Partie utilisateur](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
+- [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#accueil)
+- [Contact](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#contact)
+- [Commander](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#commander)
+- [Passer commande](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#passer-commande)
+- [Historique](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#historique)
