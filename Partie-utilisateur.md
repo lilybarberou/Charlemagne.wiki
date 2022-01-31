@@ -8,6 +8,14 @@ Cette page dispose d'un message d'accueil personnalisable par l'administrateur :
 
 Selon qu'un utilisateur soit connecté ou non, l'onglet historique sera accessible dans le menu.
 
+# Contact
+
+![Page contact](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Utilisateur/Contact.png)
+
+Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables. 
+
+Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
+
 # Commander
 
 ![Page commander](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Utilisateur/Commander.png)
@@ -36,3 +44,25 @@ Les plats présents à ce jour sont affichés lors du clic sur une de ces dates.
 <br/>
 
 Lors du clic sur le bouton Commander, on accédera à la page Passer commande.
+
+# Passer commande
+
+![Page passer commande](https://cdn.discordapp.com/attachments/899001744728682516/935194778126131300/unknown.png)
+
+Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui permettra de passer une commande.
+
+Il sera possible de choisir l'heure à lequelle on viendra chercher sa commande. Cette heure sera définie dans un intervalle choisi par l'administrateur du site sur cette date. Si l'utilisateur choisit une date hors de cet intervalle, un message d'erreur apparaitra.
+
+L'utilisateur va pouvoir choisir la quantité voulue de chacun des plats proposés. S'il choisit une quantité supérieure à celle restante, un message d'erreur apparaitra.
+
+Il y aura la possibilité de laisser un commentaire sur sa commande, et de préciser si on a l'intention d'amener ses propres contenants, ou de recevoir un email de confirmation de commande.
+
+L'administrateur pourra aussi préciser par un message personnalisable des détails sur les commandes (paiement, etc...), affiché en bas à gauche.
+
+# Historique 
+
+![Page historique](https://cdn.discordapp.com/attachments/899001744728682516/935186322992291860/unknown.png)
+
+Cette page recense toutes les commandes d'un utilisateur. En cliquant sur celles-ci on peut en observer leur contenu.
+
+Il faut au préalable être connecté sur le site pour y avoir accès. 
