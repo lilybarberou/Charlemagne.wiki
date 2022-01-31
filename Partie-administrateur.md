@@ -104,7 +104,7 @@ Elle contient une liste de tous les plats, ainsi qu'un formulaire pour en créer
 
 ![Ajout d'un plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Plats_Ajouter.png)
 
-Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (qui est facultative).
+Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (facultative).
 
 <br/>
 
@@ -113,7 +113,7 @@ Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix e
 
 ![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Plats_Modifier.png)
 
-En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations seront remplis automatiquement dans le formulaire. 
+En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations seront remplies automatiquement dans le formulaire. 
 
 <br/>
 
