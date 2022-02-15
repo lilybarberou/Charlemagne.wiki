@@ -7,7 +7,7 @@ Page d'accueil du panel admin.
 Il va permettre de personnaliser les messages de bienvenus et de détails en bas de commande.
 
 # Commandes
-La page de gestion des commanges est présentée de la manière suivante : 
+La page de gestion des commandes est présentée de la manière suivante : 
 
 - Une partie gauche qui contient un calendrier avec toutes les dates où il y a des ventes à emporter.
 - Une partie droite qui contient les détails des commandes des différents utilisateurs
@@ -20,7 +20,7 @@ Lorsqu'un utilisateur passe une commande à une certaine date, sa commande est a
 
 ![Modifier une commande](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Commandes_Modifier.png)
 
-L'administrateur pourra modifier les informations concernant la commande d'un utlisateur, comme la description de la commande, s'il a son propre contenant, la quantité de chaque plats, l'heure de récupération, et si la commande est payée ou non.
+L'administrateur pourra modifier les informations concernant la commande d'un utilisateur, comme la description de la commande, s'il a son propre contenant, la quantité de chaque plats, l'heure de récupération, et si la commande est payée ou non.
 
 
 ## Suppression d'une commande
@@ -68,11 +68,11 @@ Cette page va permettre l'ajout, la modification et la suppression d'une date.
 
 L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
 
-Cette date pourra être visible ou non à l'utilisateur. Si elle est choisie comme non visible, l'utilisateur ne la verra pas dans les dates disponibles à la vente à emporter : la case ne sera pas rouge, et elle n'apparaitra pas dans le format liste.
+Cette date pourra être visible ou non à l'utilisateur. Si elle est choisie comme non visible, l'utilisateur ne la verra pas dans les dates disponibles à la vente à emporter : la case ne sera pas rouge, et elle n’apparaîtra pas dans le format liste.
 
 Une date aura un intervalle de temps. L'utilisateur ne pourra pas choisir une heure de récupération extérieure à cet intervalle.
 
-On pourra ensuite ajouter un nombre illimité de plat à une date, parmis les plats ayant déjà été créés dans la base de données, via la page Plats. On associera à ce plat la quantité qui sera disponible à l'achat.
+On pourra ensuite ajouter un nombre illimité de plat à une date, parmi les plats ayant déjà été créés dans la base de données, via la page Plats. On associera à ce plat la quantité qui sera disponible à l'achat.
 
 &nbsp;
 
