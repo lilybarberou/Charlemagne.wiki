@@ -26,11 +26,11 @@ Les dates peuvent être affichées sous deux formats différents :
 
 - Le calendrier possédant toutes les dates disponibles pour une date à emporter, indiquée par une case rouge.
 
-    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Calendrier.png" width="50%" alt="Calendrier">
+    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Calendrier.png" width="60%" alt="Calendrier">
 
 - La liste affichant uniquement les dates possédant des ventes à emporter à partir de J-2 près 
 
-    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Liste.png" width="50%" alt="Liste">
+    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Liste.png" width="60%" alt="Liste">
 
 &nbsp;
 
