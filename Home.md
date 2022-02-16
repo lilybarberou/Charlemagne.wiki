@@ -1,4 +1,4 @@
-# Présentation
+# Sommaire
 
 [Partie utilisateur](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
 - [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#accueil)
