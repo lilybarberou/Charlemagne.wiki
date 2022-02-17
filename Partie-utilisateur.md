@@ -10,7 +10,7 @@ Selon qu'un utilisateur soit connecté ou non, l'onglet historique sera accessib
 
 # Contact
 
-![Page contact](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Utilisateur/Contact.png)
+![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Contact.png)
 
 Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables. 
 
@@ -18,7 +18,7 @@ Au moment d'envoyer le message, le formulaire va vérifier que toutes les inform
 
 # Commander
 
-![Page commander](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Utilisateur/Commander.png)
+![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander.png)
 
 Cette page contiendra d'une part un affichage permettant de sélectionner une date, et d'autre part les détails d'une date sélectionnée.
 
