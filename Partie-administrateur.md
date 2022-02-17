@@ -1,6 +1,6 @@
 # Accueil
 
-![Page d'accueil admin](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Accueil.png)
+![Page d'accueil admin](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Accueil.png)
 
 Page d'accueil du panel admin.
 
@@ -18,14 +18,14 @@ Lorsqu'un utilisateur passe une commande à une certaine date, sa commande est a
 
 ## Modification d'une commande
 
-![Modifier une commande](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Commandes_Modifier.png)
+![Modifier une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Modifier.png)
 
 L'administrateur pourra modifier les informations concernant la commande d'un utilisateur, comme la description de la commande, s'il a son propre contenant, la quantité de chaque plats, l'heure de récupération, et si la commande est payée ou non.
 
 
 ## Suppression d'une commande
 
-![Supprimer une commande](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Commandes_Supprimer.png)
+![Supprimer une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Supprimer.png)
 
 En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer la commande.
 
@@ -37,7 +37,7 @@ Cette page va permettre la gestion des comptes utilisateurs et administrateurs.
 
 ## Ajout d'un compte
 
-![Ajout d'un compte](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Comptes_Ajouter.png)
+![Ajout d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Ajouter.png)
 
 L'administrateur pourra créer des comptes pour les utilisateurs en précisant l'email, le nom d'utilisateur, son mot de passe, nom, prénom et numéro de téléphone.
 En cliquant sur la petite icone de droite, il pourra également créer des comptes admins pour lesquels il faudra uniquement renseigner le nom d'utilisateur et le mot de passe.
@@ -46,7 +46,7 @@ En cliquant sur la petite icone de droite, il pourra également créer des compt
 
 ## Modification d'un compte
 
-![Modification d'un compte](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Comptes_Modifier.png)
+![Modification d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Modifier.png)
 
 ⚠️  Il ne sera pas possible de voir en clair le mot de passe d'un utilisateur. Il faudra pour cela créer un nouveau mot de passe. Le nom d'utilisateur étant unique ne peut être modifié.
 
@@ -54,7 +54,7 @@ En cliquant sur la petite icone de droite, il pourra également créer des compt
 
 ## Suppression d'un compte
 
-![Suppression d'un compte](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Comptes_Supprimer.png)
+![Suppression d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Supprimer.png)
 
 En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le compte.
 
@@ -64,7 +64,7 @@ Cette page va permettre l'ajout, la modification et la suppression d'une date.
 
 ## Ajout d'une date
 
-![Ajout d'une date](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Dates_Ajouter.png)
+![Ajout d'une date](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Ajouter.png)
 
 L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
 
@@ -78,7 +78,7 @@ On pourra ensuite ajouter un nombre illimité de plat à une date, parmi les pla
 
 ## Modification d'une date
 
-&nbsp;![Modification d'une date](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Dates_Modifier.png)
+&nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates_Modifier.png)
 
 
 ⚠️  Il ne sera pas possible de supprimer un plat d'une date s'il a déjà été commandé.
@@ -90,7 +90,7 @@ ex : La quantité initiale est de 10. Il y a eu 10 commandes. On pourra modifier
 
 ## Suppression d'une date
 
-![Suppression d'une plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Dates_Supprimer.png)
+![Suppression d'une plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Supprimer.png)
 
 ⚠️  Il ne sera pas possible de supprimer une date s'il y a déjà eu une commande dessus.
 
@@ -102,7 +102,7 @@ Elle contient une liste de tous les plats, ainsi qu'un formulaire pour en créer
 
 ## Ajout d'un plat
 
-![Ajout d'un plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Plats_Ajouter.png)
+![Ajout d'un plat](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Plats_Ajouter.png)
 
 Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (facultative).
 
@@ -111,7 +111,7 @@ Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix e
 
 ## Modification d'un plat
 
-![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Plats_Modifier.png)
+![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Modifier.png)
 
 En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations seront remplies automatiquement dans le formulaire. 
 
@@ -119,7 +119,7 @@ En cliquant sur un plat dans la liste, il peut être modifié à notre guise, le
 
 ## Suppression d'un plat
 
-![Suppression d'un plat](https://raw.githubusercontent.com/Nahay/Portfolio/master/src/assets/Projects/Charlemagne/Admin/Plats_Suppression.png)
+![Suppression d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Suppression.png)
 
 En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le plat, la suppression de celui-ci engendre la suppression de son affichage sur une date.
 
