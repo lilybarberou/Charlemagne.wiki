@@ -4,31 +4,35 @@
 
 Page sur laquelle l'utilisateur va être redirigé par défaut.
 
-Cette page dispose d'un message d'accueil personnalisable par l'administrateur : ici "Nous faisons des ventes à emporter".
+Cette page dispose d'un message d'accueil personnalisable par l'administrateur : ici "Nous faisons des ventes à emporter !".
 
-Selon qu'un utilisateur soit connecté ou non, l'onglet historique sera accessible dans le menu.
+Si l'utilisateur est connecté, l'onglet historique sera accessible dans le menu.
+
+<br/>
 
 # Contact
 
 ![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Contact.png)
 
-Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables. 
+Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
 
 Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
+
+<br/>
 
 # Commander
 
 ![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander.png)
 
-Cette page contiendra d'une part un affichage permettant de sélectionner une date, et d'autre part les détails d'une date sélectionnée.
+Cette page contient d'une part un affichage permettant de sélectionner une date, et d'autre part les détails de la date sélectionnée.
 
 Les dates peuvent être affichées sous deux formats différents :
 
-- Le calendrier possédant toutes les dates disponibles pour une date à emporter, indiquée par une case rouge.
+- Le calendrier possédant toutes les dates disponibles pour une date à emporter, indiquées par une case rouge.
 
     <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Calendrier.png" width="60%" alt="Calendrier">
 
-- La liste affichant uniquement les dates possédant des ventes à emporter à partir de J-2 près 
+- La liste affichant uniquement les dates possédant des ventes à emporter à partir de J-7 près 
 
     <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Liste.png" width="60%" alt="Liste">
 
@@ -43,7 +47,9 @@ Les plats présents à ce jour sont affichés lors du clic sur une de ces dates.
 
 <br/>
 
-Lors du clic sur le bouton Commander, on accédera à la page Passer commande.
+Lors du clic sur le bouton Commander se situant sous la liste des plats, on accédera à la page permettant de passer sa commande.
+
+<br/>
 
 # Passer commande
 
@@ -51,13 +57,19 @@ Lors du clic sur le bouton Commander, on accédera à la page Passer commande.
 
 Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui permettra de passer une commande.
 
-Il sera possible de choisir l'heure à laquelle on viendra chercher sa commande. Cette heure sera définie dans un intervalle choisi par l'administrateur du site sur cette date. Si l'utilisateur choisit une date hors de cet intervalle, un message d'erreur apparaîtra.
+- Des renseignements sur les commandes et la date en question seront fournis en haut de la page par l'administrateur.
 
-L'utilisateur va pouvoir choisir la quantité voulue de chacun des plats proposés. S'il choisit une quantité supérieure à celle restante, un message d'erreur apparaîtra.
+- L'utilisateur va pouvoir choisir la quantité voulue de chacun des plats proposés en tapant le nombre lui-même, ou en cliquant sur les boutons + et - . S'il choisit une quantité supérieure au nombre restant, un message d'erreur apparaîtra.
 
-Il y aura la possibilité de laisser un commentaire sur sa commande, et de préciser si on a l'intention d'amener ses propres contenants, ou de recevoir un email de confirmation de commande.
+- Il sera possible de choisir l'heure à laquelle on viendra chercher sa commande. Cette heure sera définie dans un intervalle choisi par l'administrateur sur cette date. Si l'utilisateur choisit une heure hors de cet intervalle, un message d'erreur apparaîtra.
 
-L'administrateur pourra aussi préciser par un message personnalisable des détails sur les commandes (paiement, etc...), affiché en bas à gauche.
+- L'utilisateur aura la possibilité de laisser un commentaire sur sa commande, et de préciser s'il a l'intention d'amener ses propres contenants, ainsi que de recevoir un email de confirmation de commande.
+
+Un récapitulatif de la commande apparaîtra si la commande est une réussite :
+
+![Summary](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Summary.png)
+
+<br/>
 
 # Historique 
 
