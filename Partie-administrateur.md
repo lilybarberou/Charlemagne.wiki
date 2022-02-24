@@ -2,17 +2,17 @@
 
 ![Page d'accueil admin](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Accueil.png)
 
-Page d'accueil du panel admin.
+Page d'accueil du panel admin dans laquelle l'administrateur pourra personnaliser :
+- Le message de bienvenue de la page d'accueil utilisateur
+- Les informations apparaissant sur chaque commande
 
-Il va permettre de personnaliser les messages de bienvenus et de détails en bas de commande.
+<br/>
 
 # Commandes
 La page de gestion des commandes est présentée de la manière suivante : 
 
-- Une partie gauche qui contient un calendrier avec toutes les dates où il y a des ventes à emporter.
-- Une partie droite qui contient les détails des commandes des différents utilisateurs
-
-Lorsqu'un utilisateur passe une commande à une certaine date, sa commande est affichée dans les détails de celle-ci.
+- Une partie gauche qui contient un calendrier avec toutes les dates où il y a des ventes à emporter (cases orange)
+- Une partie droite qui contient les détails des commandes des différents utilisateurs pour la date sélectionnée
 
 <br/>
 
@@ -20,14 +20,32 @@ Lorsqu'un utilisateur passe une commande à une certaine date, sa commande est a
 
 ![Modifier une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Modifier.png)
 
-L'administrateur pourra modifier les informations concernant la commande d'un utilisateur, comme la description de la commande, s'il a son propre contenant, la quantité de chaque plats, l'heure de récupération, et si la commande est payée ou non.
+- Chaque commande réalisée apparaîtra dans la liste déroulante, décrite avec le nom/prénom de l'utilisateur qui a passé commande ainsi que l'heure de retrait choisie.
 
+- Lorsqu'on clique sur une de ces commandes, on aura le détail des plats commandés avec leur quantité.
+
+- Il est possible de modifier la quantité d'un plat ou de le supprimer en cliquant sur l'icone 🗑️  à droite de la quantité. Si la commande ne contient plus rien, elle est supprimée.
+
+- On pourra également modifier l'heure de retrait, le choix d'un contenant et le commentaire.
+
+<br/>
+
+    ⚠️  Les modifications devraient être faites suite à une demande utilisateur. Autrement celui-ci ne sera pas prévenu des modifications.
+
+<br/>
 
 ## Suppression d'une commande
 
 ![Supprimer une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Supprimer.png)
 
-En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer la commande.
+Une commande peut être rendue invisible en cliquant sur l'icone 🗑️ dans son aperçu. <br/>
+Elle sera supprimée de la liste d'affichage afin de réduire la liste au fur à et mesure, mais ne sera cependant pas supprimée de la base de données.
+
+<br/>
+
+    ⚠️  Une commande invisible ne pourra redevenir visible. Pour la voir, il faudra télécharger le rapport de la date.
+
+<br/>
 
 # Comptes
 
@@ -39,7 +57,9 @@ Cette page va permettre la gestion des comptes utilisateurs et administrateurs.
 
 ![Ajout d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Ajouter.png)
 
-L'administrateur pourra créer des comptes pour les utilisateurs en précisant l'email, le nom d'utilisateur, son mot de passe, nom, prénom et numéro de téléphone.
+L'administrateur pourra créer des comptes pour les utilisateurs en précisant le nom d'utilisateur, le mot de passe, l'email, nom, prénom et numéro de téléphone (facultatif).
+</br>
+
 En cliquant sur la petite icone de droite, il pourra également créer des comptes admins pour lesquels il faudra uniquement renseigner le nom d'utilisateur et le mot de passe.
 
 &nbsp;
@@ -48,7 +68,9 @@ En cliquant sur la petite icone de droite, il pourra également créer des compt
 
 ![Modification d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Modifier.png)
 
-⚠️  Il ne sera pas possible de voir en clair le mot de passe d'un utilisateur. Il faudra pour cela créer un nouveau mot de passe. Le nom d'utilisateur étant unique ne peut être modifié.
+<br/>
+
+    ⚠️  Il ne sera pas possible de voir en clair le mot de passe d'un utilisateur. Il faudra pour cela créer un nouveau mot de passe. Le nom d'utilisateur étant unique ne peut être modifié.
 
 &nbsp;
 
@@ -58,21 +80,29 @@ En cliquant sur la petite icone de droite, il pourra également créer des compt
 
 En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le compte.
 
+<br/>
+
+    ⚠️  La suppression d'un utilisateur le rend invisible dans la liste d'affichage des comptes, mais il ne disparait pas de la base de données. Un administrateur sera cependant totalement supprimé.
+
+<br/>
+
 # Dates
 
 Cette page va permettre l'ajout, la modification et la suppression d'une date.
+
+<br/>
 
 ## Ajout d'une date
 
 ![Ajout d'une date](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Ajouter.png)
 
-L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
+- L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
 
-Cette date pourra être visible ou non à l'utilisateur. Si elle est choisie comme non visible, l'utilisateur ne la verra pas dans les dates disponibles à la vente à emporter : la case ne sera pas rouge, et elle n’apparaîtra pas dans le format liste.
+- Cette date pourra être visible ou non à l'utilisateur. Si elle est choisie comme non visible, l'utilisateur ne la verra pas dans les dates disponibles à la vente à emporter : la case ne sera pas rouge, et elle n’apparaîtra pas dans le format liste.
 
-Une date aura un intervalle de temps. L'utilisateur ne pourra pas choisir une heure de récupération extérieure à cet intervalle.
+- Une date aura un intervalle pour l'heure de retrait. L'utilisateur ne pourra pas choisir une heure de retrait extérieure à cet intervalle.
 
-On pourra ensuite ajouter un nombre illimité de plat à une date, parmi les plats ayant déjà été créés dans la base de données, via la page Plats. On associera à ce plat la quantité qui sera disponible à l'achat.
+- On pourra ensuite ajouter un nombre illimité de plat à une date, parmi les plats ayant déjà été créés dans la base de données, via la page Plats. On associera à ce plat la quantité qui sera disponible à l'achat.
 
 &nbsp;
 
@@ -80,11 +110,12 @@ On pourra ensuite ajouter un nombre illimité de plat à une date, parmi les pla
 
 &nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates_Modifier.png)
 
+<br/>
 
-⚠️  Il ne sera pas possible de supprimer un plat d'une date s'il a déjà été commandé.
+    ⚠️  Il ne sera pas possible de supprimer un plat d'une date s'il a déjà été commandé.
 
-⚠️  Il ne sera pas possible de modifier la quantité à un nombre inférieur si le nombre de commande dépasse cette nouvelle quantité.\
-ex : La quantité initiale est de 10. Il y a eu 10 commandes. On pourra modifier la quantité à 11, mais pas à 9.
+    ⚠️  Il ne sera pas possible de modifier la quantité à un nombre inférieur si le nombre de commande dépasse cette nouvelle quantité.
+        ex : La quantité initiale est de 10. Il y a eu 10 commandes. On pourra modifier la quantité à 11, mais pas à 9.
 
 &nbsp;
 
@@ -92,19 +123,23 @@ ex : La quantité initiale est de 10. Il y a eu 10 commandes. On pourra modifier
 
 ![Suppression d'une plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Supprimer.png)
 
-⚠️  Il ne sera pas possible de supprimer une date s'il y a déjà eu une commande dessus.
+<br/>
+
+    ⚠️  Il ne sera pas possible de supprimer une date s'il y a déjà eu une commande dessus.
+
+<br/>
 
 # Plats
 
 Cette page permet l'ajout, la modification et la suppression de plat. 
 
-Elle contient une liste de tous les plats, ainsi qu'un formulaire pour en créer.
+Elle contient une liste de tous les plats présents dans la base de données, ainsi qu'un formulaire pour en créer.
 
 ## Ajout d'un plat
 
 ![Ajout d'un plat](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Plats_Ajouter.png)
 
-Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (facultative).
+- Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (facultative).
 
 <br/>
 
@@ -113,7 +148,7 @@ Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix e
 
 ![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Modifier.png)
 
-En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations seront remplies automatiquement dans le formulaire. 
+- En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations actuelles seront remplies automatiquement dans le formulaire. 
 
 <br/>
 
@@ -121,8 +156,13 @@ En cliquant sur un plat dans la liste, il peut être modifié à notre guise, le
 
 ![Suppression d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Suppression.png)
 
-En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le plat, la suppression de celui-ci engendre la suppression de son affichage sur une date.
+- En cliquant sur l'icone 🗑️ , une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le plat.
 
-⚠️ Si le plat a déjà été commandé, la suppression va être impossible, et un message d'erreur sera affiché.
+- La suppression de celui-ci le rend invisible dans la liste des entrées/plats/desserts, mais il apparaîtra tout de même dans l'onglet représenté par l'icone 👁️.
 
 <br/>
+
+    ⚠️ La suppression d'un plat n'aura aucune conséquence sur les dates ou les commandes.
+
+<br/>
+
