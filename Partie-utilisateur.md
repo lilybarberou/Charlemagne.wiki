@@ -65,6 +65,8 @@ Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui 
 
 - L'utilisateur aura la possibilité de laisser un commentaire sur sa commande, et de préciser s'il a l'intention d'amener ses propres contenants, ainsi que de recevoir un email de confirmation de commande.
 
+&nbsp;
+
 Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 
 ![Summary](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Summary.png)
