@@ -61,7 +61,7 @@ Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui 
 
 - L'utilisateur va pouvoir choisir la quantité voulue de chacun des plats proposés en tapant le nombre lui-même, ou en cliquant sur les boutons + et - . S'il choisit une quantité supérieure au nombre restant, un message d'erreur apparaîtra.
 
-- Il sera possible de choisir l'heure à laquelle on viendra chercher sa commande. Cette heure sera définie dans un intervalle choisi par l'administrateur sur cette date. Si l'utilisateur choisit une heure hors de cet intervalle, un message d'erreur apparaîtra.
+- Une heure à laquelle on viendra chercher sa commande devra être renseignée. Cette heure sera définie dans un intervalle choisi par l'administrateur sur cette date. Si l'utilisateur choisit une heure hors de cet intervalle, un message d'erreur apparaîtra.
 
 - L'utilisateur aura la possibilité de laisser un commentaire sur sa commande, et de préciser s'il a l'intention d'amener ses propres contenants, ainsi que de recevoir un email de confirmation de commande.
 
