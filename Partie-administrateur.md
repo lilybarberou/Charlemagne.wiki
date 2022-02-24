@@ -166,3 +166,10 @@ Elle contient une liste de tous les plats présents dans la base de données, ai
 
 <br/>
 
+## Plats invisibles
+
+![Plats invisibles](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Visibilite.png)
+
+- Cet onglet va afficher la liste des tous les plats passés en invisible.
+
+- En cliquant sur l'icone 👁️ à la droite du plat, il sera possible de le refaire passer en visible, le faisant réapparaitre dans les onglets entrées/plats/desserts.
