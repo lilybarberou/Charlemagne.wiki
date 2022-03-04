@@ -18,7 +18,7 @@ La page de gestion des commandes est présentée de la manière suivante :
 
 ## Modification d'une commande
 
-![Modifier une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Modifier.png)
+![Modifier une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes.png)
 
 - Chaque commande réalisée apparaîtra dans la liste déroulante, décrite avec le nom/prénom de l'utilisateur qui a passé commande ainsi que l'heure de retrait choisie.
 
@@ -35,8 +35,6 @@ La page de gestion des commandes est présentée de la manière suivante :
 <br/>
 
 ## Suppression d'une commande
-
-![Supprimer une commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Commandes_Supprimer.png)
 
 Une commande peut être rendue invisible en cliquant sur l'icone 🗑️ dans son aperçu. <br/>
 Elle sera supprimée de la liste d'affichage afin de réduire la liste au fur à et mesure, mais ne sera cependant pas supprimée de la base de données.
@@ -55,28 +53,27 @@ Cette page va permettre la gestion des comptes utilisateurs et administrateurs.
 
 ## Ajout d'un compte
 
-![Ajout d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Ajouter.png)
+![Compte utilisateur](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_utilisateurs.png)
 
 L'administrateur pourra créer des comptes pour les utilisateurs en précisant le nom d'utilisateur, le mot de passe, l'email, nom, prénom et numéro de téléphone (facultatif).
+
 </br>
 
 En cliquant sur la petite icone de droite, il pourra également créer des comptes admins pour lesquels il faudra uniquement renseigner le nom d'utilisateur et le mot de passe.
 
+</br>
+
+![Compte admin](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_admin.png)
+
 &nbsp;
 
 ## Modification d'un compte
-
-![Modification d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Modifier.png)
-
-<br/>
 
     ⚠️  Il ne sera pas possible de voir en clair le mot de passe d'un utilisateur. Il faudra pour cela créer un nouveau mot de passe. Le nom d'utilisateur étant unique ne peut être modifié.
 
 &nbsp;
 
 ## Suppression d'un compte
-
-![Suppression d'un compte](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Comptes_Supprimer.png)
 
 En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le compte.
 
@@ -88,13 +85,13 @@ En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse 
 
 # Dates
 
+&nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates.png)
+
 Cette page va permettre l'ajout, la modification et la suppression d'une date.
 
 <br/>
 
 ## Ajout d'une date
-
-![Ajout d'une date](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Ajouter.png)
 
 - L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
 
@@ -108,10 +105,6 @@ Cette page va permettre l'ajout, la modification et la suppression d'une date.
 
 ## Modification d'une date
 
-&nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates_Modifier.png)
-
-<br/>
-
     ⚠️  Il ne sera pas possible de supprimer un plat d'une date s'il a déjà été commandé.
 
     ⚠️  Il ne sera pas possible de modifier la quantité à un nombre inférieur si le nombre de commande dépasse cette nouvelle quantité.
@@ -120,8 +113,6 @@ Cette page va permettre l'ajout, la modification et la suppression d'une date.
 &nbsp;
 
 ## Suppression d'une date
-
-![Suppression d'une plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Dates_Supprimer.png)
 
 <br/>
 
@@ -137,8 +128,6 @@ Elle contient une liste de tous les plats présents dans la base de données, ai
 
 ## Ajout d'un plat
 
-![Ajout d'un plat](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Plats_Ajouter.png)
-
 - Lors de l'ajout d'un plat, il faut renseigner un nom (qui est unique), un prix et une description (facultative).
 
 <br/>
@@ -146,15 +135,13 @@ Elle contient une liste de tous les plats présents dans la base de données, ai
 
 ## Modification d'un plat
 
-![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Modifier.png)
+![Modification d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats.png)
 
 - En cliquant sur un plat dans la liste, il peut être modifié à notre guise, les informations actuelles seront remplies automatiquement dans le formulaire. 
 
 <br/>
 
 ## Suppression d'un plat
-
-![Suppression d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Plats_Suppression.png)
 
 - En cliquant sur l'icone 🗑️ , une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le plat.
 
