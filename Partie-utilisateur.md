@@ -1,6 +1,6 @@
 # Accueil
 
-![Accueil](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Accueil_Connecte.png)
+![Accueil](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Accueil_Deconnecté.png)
 
 - Page sur laquelle l'utilisateur va être redirigé par défaut.
 
@@ -69,7 +69,7 @@ Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui 
 
 Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 
-![Summary](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Summary.png)
+<img src="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Summary.png" alt="Summary" width="700" height="600"/>
 
 <br/>
 
@@ -83,6 +83,14 @@ Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 
 <br/>
 
-![Détails historique](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/History_details.png)
+<img src="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/History_details.png" alt="Détails historique" width="700" height="600"/>
 
 - En cliquant sur un des plats, on pourra voir son prix et sa description.
+
+<br/>
+
+# Thèmes
+
+![Thème clair](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Theme_clair.png)
+
+- En cliquant sur l'icone 💡 , le site basculera sur le thème clair, tandis que l'icone 🌙 fera basculer le site sur le thème sombre.
