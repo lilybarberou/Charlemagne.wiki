@@ -45,6 +45,14 @@ Elle sera supprimée de la liste d'affichage afin de réduire la liste au fur à
 
 <br/>
 
+## Rapport
+
+En cliquant sur le bouton "Télécharger le rapport", un fichier Excel contenant les informations des commandes du jour sera téléchargé.
+
+![Rapport Excel](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Admin/Rapport.png)
+
+<br/>
+
 # Comptes
 
 Cette page va permettre la gestion des comptes utilisateurs et administrateurs.
