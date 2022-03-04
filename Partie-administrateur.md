@@ -85,13 +85,13 @@ En cliquant sur 🗑️ une confirmation apparaît sur l'écran, et nous laisse 
 
 # Dates
 
-&nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates.png)
-
 Cette page va permettre l'ajout, la modification et la suppression d'une date.
 
 <br/>
 
 ## Ajout d'une date
+
+&nbsp;![Modification d'une date](https://raw.githubusercontent.com//Nahay/Assets/master/Charlemagne/Admin/Dates.png)
 
 - L'administrateur pourra créer une date qui sera disponible à la vente à emporter.
 
