@@ -6,6 +6,7 @@
 - [Commander](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#commander)
 - [Passer commande](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#passer-commande)
 - [Historique](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#historique)
+- [Thèmes](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#th%C3%A8mes)
 
 [Partie administrateur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
 - [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#accueil)
