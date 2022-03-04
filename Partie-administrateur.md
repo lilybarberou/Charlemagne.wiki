@@ -145,7 +145,7 @@ Elle contient une liste de tous les plats présents dans la base de données, ai
 
 - En cliquant sur l'icone 🗑️ , une confirmation apparaît sur l'écran, et nous laisse le choix d'annuler ou de supprimer le plat.
 
-- La suppression de celui-ci le rend invisible dans la liste des entrées/plats/desserts, mais il apparaîtra tout de même dans l'onglet représenté par l'icone 👁️.
+- La suppression de celui-ci le rend invisible dans la liste des entrées/plats/desserts/divers, mais il apparaîtra tout de même dans l'onglet représenté par l'icone 👁️.
 
 <br/>
 
@@ -159,4 +159,4 @@ Elle contient une liste de tous les plats présents dans la base de données, ai
 
 - Cet onglet va afficher la liste des tous les plats passés en invisible.
 
-- En cliquant sur l'icone 👁️ à la droite du plat, il sera possible de le refaire passer en visible, le faisant réapparaitre dans les onglets entrées/plats/desserts.
+- En cliquant sur l'icone 👁️ à la droite du plat, il sera possible de le refaire passer en visible, le faisant réapparaitre dans les onglets entrées/plats/desserts/divers.
