@@ -10,16 +10,6 @@
 
 <br/>
 
-# Contact
-
-![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Contact.png)
-
-- Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
-
-- Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
-
-<br/>
-
 # Commander
 
 ![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander.png)
@@ -86,6 +76,16 @@ Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 <img src="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/History_details.png" alt="Détails historique" width="700" height="600"/>
 
 - En cliquant sur un des plats, on pourra voir son prix et sa description.
+
+<br/>
+
+# Contact
+
+![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Contact.png)
+
+- Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
+
+- Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
 
 <br/>
 
