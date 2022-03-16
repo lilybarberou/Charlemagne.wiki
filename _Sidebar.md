@@ -2,10 +2,10 @@
 
 [Partie utilisateur](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
 - [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#accueil)
-- [Contact](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#contact)
 - [Commander](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#commander)
 - [Passer commande](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#passer-commande)
 - [Historique](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#historique)
+- [Contact](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#contact)
 - [Thèmes](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#th%C3%A8mes)
 
 [Partie administrateur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
