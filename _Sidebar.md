@@ -19,6 +19,8 @@
 
 ## Guide Développeur
 
+[Installation](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
+
 [Client](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
 - []()
 - []()
