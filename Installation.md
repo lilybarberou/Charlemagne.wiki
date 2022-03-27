@@ -1,5 +1,3 @@
-## Installation
-
 Prérequis :
 - [NodeJs](https://nodejs.org/en/download/)
 - [MongoDB Community](https://www.mongodb.com/try/download/community)
