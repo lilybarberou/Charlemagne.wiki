@@ -1,5 +1,3 @@
-# Sommaire
-
 ## Guide Utilisateur
 
 [Partie utilisateur](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
