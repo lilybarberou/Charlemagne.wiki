@@ -19,13 +19,13 @@
 
 [Installation](https://github.com/Nahay/Charlemagne/wiki/Installation)
 
-[Client](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front)
-- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#structure)
-- [Navigation](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#navigation)
-- [Services](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#services)
-- [Style](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#style)
+[Client](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Client)
+- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Client#structure)
+- [Navigation](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Client#navigation)
+- [Services](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Client#services)
+- [Style](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Client#style)
 
-[Serveur](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back)
-- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#structure)
-- [Routes](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#routes)
-- [Models](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#models)
+[Serveur](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Serveur)
+- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Serveur#structure)
+- [Routes](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Serveur#routes)
+- [Models](https://github.com/Nahay/Charlemagne/wiki/Guide-D%C3%A9veloppeur-Serveur#models)
