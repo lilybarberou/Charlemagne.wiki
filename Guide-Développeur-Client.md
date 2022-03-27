@@ -64,7 +64,7 @@ Si l'utilisateur n'est pas connecté sur la partie utilisateur, il sera redirig�
 
 - La vérification se fait via la base de données. Les informations du comptes sont stockées dans le localstorage, accessibles comme ceci :
 
-![localstorage](https://cdn.discordapp.com/attachments/535830347942723584/956896613698273322/unknown.png)
+![localstorage](https://github.com/Nahay/Assets/blob/master/Charlemagne/localstorage.png)
 
 Le back va décrypter le token, qui contient les informations servant à l'authentification du compte. Si ces informations correspondent à celles d'un compte stocké dans la base de données, on peut accéder à la page.
 
