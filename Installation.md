@@ -53,7 +53,7 @@ npm start
 
 Pour que la base de données soit créée, ouvrir MongoDBCompass et cliquer sur `Fill in connection fields individually` , puis `connect` sans modifier les valeurs par défaut. La base de données sera créée automatiquement et sera accessible sous le nom de `charlemagne` .
 
-![MongoDBCompass](https://cdn.discordapp.com/attachments/535830347942723584/956937700437549144/unknown.png)
+![MongoDBCompass](https://github.com/Nahay/Assets/blob/master/Charlemagne/mongodb.png)
 
 - Dans la collection `admins` , il faudra créer un compte administrateur pour pouvoir accéder à la partie administrateur du site une première fois. Pour cela, cliquer sur `ADD DATA` puis `Insert Document` . En dessous d'`_id`, vous pourrez ajouter ce compte :
 
