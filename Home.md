@@ -17,15 +17,15 @@
 
 ## Guide Développeur
 
-[Installation](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
+[Installation](https://github.com/Nahay/Charlemagne/wiki/Installation)
 
-[Client](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
-- []()
-- []()
-- []()
-- []()
+[Client](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front)
+- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#structure)
+- [Navigation](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#navigation)
+- [Services](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#services)
+- [Style](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-front#style)
 
-[Serveur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
-- []()
-- []()
-- []()
+[Serveur](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back)
+- [Structure](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#structure)
+- [Routes](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#routes)
+- [Models](https://github.com/Nahay/Charlemagne/wiki/Guide-dev-back#models)
