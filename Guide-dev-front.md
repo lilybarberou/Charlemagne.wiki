@@ -12,6 +12,8 @@ Par exemple, le composant `InputButton` est appelé dans à peu près toutes les
 
 Ces composants sont stockés dans le dossier `components/generic` .
 
+<br/>
+
 # Navigation
 
 Le fichier `App.js` va mener l'utlisateur vers le bon routeur en fonction de l'url choisie.
@@ -68,6 +70,8 @@ Le back va décrypter le token, qui contient les informations servant à l'authe
 
 - Si on ne veut pas protéger la route, on peut juste utiliser `Route` au lieu de `ProtectedUserRoute` / `ProtectedAdminRoute` .
 
+<br/>
+
 # Services
 
 Les services servent à effectuer des requêtes vers l'api depuis l'application React (front). Ils contiennent des fonctions qui vont chacune effectuer une requête `post` , `get` , `patch` ou `delete` sur l'api dont on a renseigné l'url dans la variable `API_URL` .
@@ -109,6 +113,8 @@ const getAdminById = async (id, token) => {
 ```
 
 *Contrairement aux routes privées, la vérification est ici faite dans le back au lieu du front, celui-ci ne servant qu'à passer le token dans la requête.*
+
+<br/>
 
 # Style
 
