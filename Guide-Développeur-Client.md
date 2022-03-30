@@ -12,6 +12,21 @@ Par exemple, le composant `InputButton` est appelé dans à peu près toutes les
 
 Ces composants sont stockés dans le dossier `components/generic` .
 
+## Images de la page d'accueil
+
+Les images sont stockées dans le dossier Assets. Elles sont répertoriées dans le fichier index.js du dossier, qui va permettre de les importer en tant qu'objet pour les utiliser dans le jsx.
+
+Pour ajouter une image au carousel de la page d'accueil, il suffit d'ajouter l'image à la liste des imports dans l'index, comme pour les autres images :
+
+```js
+import  img1  from  './01.jpg';
+
+export {
+	img1,
+	// ...
+}
+```
+
 <br/>
 
 # Navigation
