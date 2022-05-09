@@ -2,7 +2,7 @@
 
 C'est le fichier `index.js` qui va gérer toute la structure de l'api.
 
-On va définir des routes qui vont faire correspondre les requêtes voulues à l'url passée dans les appels à l'api. Par exemple, pour la route `usersRoute`, on a attribué l'url `user` :
+On va définir des routes qui vont faire correspondre les requêtes voulues à l'url passée dans les appels à l'api. Par exemple, pour la route `usersRoute`, on a attribué l'url `users` :
 
 ```js
 // on importe la route
